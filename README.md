@@ -87,3 +87,13 @@ terraform destroy
 **Note:** Production deployment should additionally include HTTPS, SSH-key authentication, restricted administrative access, monitoring alerts, and secure secret management.
 
 
+---
+
+<div align="center">
+
+**If this project helped you, give the repo a ⭐. It helps more people find it.**
+
+Built with ❤️ by **Saranjib Kuanar**
+
+</div>
+
